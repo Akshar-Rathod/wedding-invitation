@@ -46,7 +46,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ config, viewSide = 'br
       {/* Main Couple Names & Typography */}
       <div className="w-full max-w-3xl mx-auto text-center my-auto py-6 sm:py-8 flex flex-col items-center">
         <ScrollReveal delay={0.2} yOffset={25}>
-          <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-text-primary tracking-tight leading-[1.15]">
+          <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl font-normal text-text-primary tracking-tight leading-[1.15]">
             <span className="block text-olive-deep">{firstName1}</span>
             <span className="font-script text-3xl sm:text-5xl md:text-6xl text-champagne-dark my-1 sm:my-2 block select-none">
               &

@@ -32,7 +32,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({ config, viewSide =
         <span className="font-script text-3xl sm:text-4xl text-champagne-dark block">
           The Bride
         </span>
-        <h3 className="font-serif text-2xl sm:text-3xl text-olive-deep font-normal mt-0.5">{bride.name}</h3>
+        <h3 className="font-serif text-3xl sm:text-4xl text-olive-deep font-normal mt-0.5">{bride.name}</h3>
         {bride.parents && (
           <p className="font-serif italic text-sm sm:text-base text-text-primary/90 mt-1.5">{bride.parents}</p>
         )}
@@ -63,7 +63,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({ config, viewSide =
         <span className="font-script text-3xl sm:text-4xl text-champagne-dark block">
           The Groom
         </span>
-        <h3 className="font-serif text-2xl sm:text-3xl text-olive-deep font-normal mt-0.5">{groom.name}</h3>
+        <h3 className="font-serif text-3xl sm:text-4xl text-olive-deep font-normal mt-0.5">{groom.name}</h3>
         {groom.parents && (
           <p className="font-serif italic text-sm sm:text-base text-text-primary/90 mt-1.5">{groom.parents}</p>
         )}

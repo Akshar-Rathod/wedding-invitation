@@ -55,7 +55,7 @@ export const ClosingSection: React.FC<ClosingSectionProps> = ({ config }) => {
             {invitation.closingMessage || "Your presence and warm blessings will make our special day truly unforgettable."}
           </p>
 
-          <div className="mt-6 font-serif text-2xl sm:text-3xl text-olive-deep font-medium">
+          <div className="mt-6 font-serif text-3xl sm:text-4xl text-olive-deep font-medium">
             {couple.displayName}
           </div>
 

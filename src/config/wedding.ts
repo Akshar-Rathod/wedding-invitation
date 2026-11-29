@@ -88,7 +88,7 @@ export const brideWeddingConfig: WeddingConfig = {
     {
       id: 'mameru',
       title: 'Rudu Mameru Shobhavshe',
-      tagline: "Maternal Uncle's Loving Gifts & Blessings (Mosaad)",
+      tagline: "Maternal Uncle's Loving Gifts & Blessings (Mosaal)",
       date: 'December 13, 2026',
       day: 'Sunday',
       startTime: '11:30 AM',

@@ -43,7 +43,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
           </ScrollReveal>
         )}
 
-        {/* ================= BRIDE SIDE: RAJPURA FAMILY & MOSAAD PAKSH ================= */}
+        {/* ================= BRIDE SIDE: RAJPURA FAMILY & Mosaal PAKSH ================= */}
         {viewSide === 'bride' && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 mt-6 text-left sm:text-center">
             
@@ -97,12 +97,12 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
               </div>
             </ScrollReveal>
 
-            {/* Card 2: Mosaad Paksh (Munjpara Parivar) */}
+            {/* Card 2: Mosaal Paksh (Munjpara Parivar) */}
             <ScrollReveal delay={0.35} yOffset={20}>
               <div className="bg-bg-secondary/70 p-6 sm:p-8 rounded-sm stationery-border text-center flex flex-col justify-between h-full shadow-sm hover:shadow-md transition-shadow">
                 <div>
                   <span className="font-sans text-[11px] tracking-widest uppercase text-champagne-dark font-semibold block">
-                    Mosaad Paksh • Maternal Family
+                    Mosaal Paksh • Maternal Family
                   </span>
 
                   <h3 className="font-serif text-xl sm:text-2xl text-olive-deep font-normal mt-2">
@@ -142,7 +142,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
           </div>
         )}
 
-        {/* ================= GROOM SIDE: GOSWAMI FAMILY & MOSAAD PAKSH ================= */}
+        {/* ================= GROOM SIDE: GOSWAMI FAMILY & Mosaal PAKSH ================= */}
         {viewSide === 'groom' && (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mt-6 text-left sm:text-center">
             
@@ -243,12 +243,12 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
               </div>
             </ScrollReveal>
 
-            {/* Groom Card 3: Maternal Family (Mosaad Paksh) */}
+            {/* Groom Card 3: Maternal Family (Mosaal Paksh) */}
             <ScrollReveal delay={0.35} yOffset={20}>
               <div className="bg-bg-secondary/70 p-5 sm:p-6 rounded-sm stationery-border text-center flex flex-col justify-between h-full shadow-sm hover:shadow-md transition-shadow">
                 <div>
                   <span className="font-sans text-[11px] tracking-widest uppercase text-champagne-dark font-semibold block">
-                    Maternal Family • Mosaad Paksh
+                    Maternal Family • Mosaal Paksh
                   </span>
 
                   <h3 className="font-serif text-lg sm:text-xl text-olive-deep font-normal mt-2">
@@ -260,7 +260,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
 
                   <div className="mt-3 pt-3 border-t border-champagne/40">
                     <span className="font-sans text-[10px] tracking-wider uppercase text-text-secondary block">
-                      Bhavnagar Mosaad Family
+                      Bhavnagar Mosaal Family
                     </span>
                     <div className="font-serif text-xs text-text-secondary mt-1 space-y-0.5">
                       <p>Shree Chaturgiri Dolatgiri Goswami</p>
@@ -271,7 +271,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
 
                   <div className="mt-3 pt-3 border-t border-champagne/30">
                     <span className="font-sans text-[10px] tracking-wider uppercase text-text-secondary block">
-                      Rupavati Mosaad Family
+                      Rupavati Mosaal Family
                     </span>
                     <div className="font-serif text-xs text-text-secondary mt-1 space-y-0.5">
                       <p>Shree Maheshgiri Vajegiri Goswami</p>
@@ -283,7 +283,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
 
                 <div className="mt-4 pt-3 border-t border-champagne/40">
                   <span className="font-script text-lg text-champagne-dark">
-                    Rudu Mosaad Shobhavshe
+                    Rudu Mosaal Shobhavshe
                   </span>
                 </div>
               </div>

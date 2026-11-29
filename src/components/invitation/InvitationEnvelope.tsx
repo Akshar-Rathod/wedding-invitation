@@ -133,7 +133,7 @@ export const InvitationEnvelope: React.FC<InvitationEnvelopeProps> = ({
             >
               <SacredInvocation compact viewSide={viewSide} />
 
-              <div className="font-serif text-2xl sm:text-3xl text-olive-deep mt-2 font-medium">
+              <div className="font-serif text-3xl sm:text-4xl text-olive-deep mt-2 font-medium">
                 {config.couple.displayName}
               </div>
 
@@ -230,7 +230,7 @@ export const InvitationEnvelope: React.FC<InvitationEnvelopeProps> = ({
             {config.invitation.heading}
           </p>
 
-          <h1 className="font-serif text-2xl sm:text-3xl text-olive-deep mt-1 font-normal tracking-wide">
+          <h1 className="font-serif text-3xl sm:text-4xl text-olive-deep mt-1 font-normal tracking-wide">
             {config.couple.displayName}
           </h1>
 

@@ -143,7 +143,7 @@ export const MusicToggle: React.FC<MusicToggleProps> = ({ config, autoPlayTrigge
   }
 
   return (
-    <div className="fixed safe-fixed-bottom safe-fixed-right z-40 print:hidden">
+    <div className="fixed top-3 left-3 z-40 print:hidden">
       <button
         onClick={toggleMusic}
         type="button"
