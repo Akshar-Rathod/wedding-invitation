@@ -8,7 +8,7 @@ export const brideWeddingConfig: WeddingConfig = {
     name: 'Priyanka Rajpura',
     parents: 'Daughter of Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura',
     bio: 'M.Sc. IT • Blessed by Shree Ambaji Mataji & Family',
-    image: '/images/couple/bride.svg',
+    image: '/images/couple/bride.webp',
     imagePosition: 'center 30%',
   },
 
@@ -16,7 +16,7 @@ export const brideWeddingConfig: WeddingConfig = {
     name: 'Paras Goswami',
     parents: 'Son of Mrs. Ritaben & Mr. Rameshbharthi Balabharthi Goswami',
     bio: 'B.C.A. • With the sacred blessings of elders and family',
-    image: '/images/couple/groom.svg',
+    image: '/images/couple/groom.webp',
     imagePosition: 'center 25%',
   },
 
@@ -26,7 +26,7 @@ export const brideWeddingConfig: WeddingConfig = {
     tagline: 'The Golden Vow • Two Hearts, One Auspicious Beginning',
     story:
       'With the divine grace of Lord Ganesha, Shree Ambaji Mataji, and our beloved elders, our families joyfully unite as we begin our sacred journey of forever.',
-    image: '/images/couple/couple.svg',
+    image: '/images/couple/couple.webp',
     imagePosition: 'center 35%',
   },
 
@@ -222,7 +222,7 @@ export const groomWeddingConfig: WeddingConfig = {
     name: 'Priyanka Rajpura',
     parents: 'Daughter of Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura (Bhavnagar)',
     bio: 'M.Sc. IT • Blessed by Shree Ambaji Mataji & Family',
-    image: '/images/couple/bride.svg',
+    image: '/images/couple/bride.webp',
     imagePosition: 'center 30%',
   },
 
@@ -230,7 +230,7 @@ export const groomWeddingConfig: WeddingConfig = {
     name: 'Parasbharthi Goswami',
     parents: 'Son of Mrs. Ritaben & Mr. Rameshbharthi Balabharthi Goswami (Bordi, Bhavnagar)',
     bio: 'B.C.A. • With the divine grace of Lord Shiva & Shree Kamakhya Mataji',
-    image: '/images/couple/groom.svg',
+    image: '/images/couple/groom.webp',
     imagePosition: 'center 25%',
   },
 
@@ -240,7 +240,7 @@ export const groomWeddingConfig: WeddingConfig = {
     tagline: 'The Golden Vow • Two Hearts, One Auspicious Beginning',
     story:
       'With the divine grace of Lord Ganesha, our Ishtadev Lord Shiva (Shree Bholanath), our Kuldevi Shree Kamakhya Mataji, and our revered elders, our families joyfully unite as we begin our sacred journey of forever.',
-    image: '/images/couple/couple.svg',
+    image: '/images/couple/couple.webp',
     imagePosition: 'center 35%',
   },
 
