@@ -56,7 +56,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
                   </span>
                   
                   <h3 className="font-serif text-xl sm:text-2xl text-olive-deep font-normal mt-2">
-                    Mrs. Jayshreeben & Mr. Daksheshbhai Rajpura
+                    Mrs. Jayshreeben & Mr. Daxeshbhai Rajpura
                   </h3>
 
                   <div className="mt-3 pt-3 border-t border-champagne/40">
@@ -82,7 +82,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ config, viewSide =
                       Brothers & Sisters (સ્નેહાધીન)
                     </span>
                     <p className="font-serif text-xs sm:text-sm text-olive-deep font-medium mt-1">
-                      Krunal Daksheshbhai Rajpura <span className="text-[11px] font-sans text-text-secondary font-normal">(Brother)</span>
+                      Krunal Daxeshbhai Rajpura <span className="text-[11px] font-sans text-text-secondary font-normal">(Brother)</span>
                     </p>
                     <p className="font-serif text-xs sm:text-sm text-olive-deep font-medium mt-0.5">
                       Vidita Jigneshbhai • Vrushti Jigneshbhai

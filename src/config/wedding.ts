@@ -6,7 +6,7 @@ import { WeddingConfig } from '../types/wedding';
 export const brideWeddingConfig: WeddingConfig = {
   bride: {
     name: 'Priyanka Rajpura',
-    parents: 'Daughter of Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura',
+    parents: 'Daughter of Mrs. Jayshreeben & Mr. Daxeshbhai Shivlal Rajpura',
     bio: 'M.Sc. IT • Blessed by Shree Ambaji Mataji & Family',
     image: '/images/couple/bride.webp',
     imagePosition: 'center 30%',
@@ -49,7 +49,7 @@ export const brideWeddingConfig: WeddingConfig = {
     address: 'Ring Road, Opposite Shriji Party Plot, Bhavnagar, Gujarat, India',
     city: 'Bhavnagar, Gujarat',
     mapsUrl:
-      'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+      'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
   },
 
   events: [
@@ -65,7 +65,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'Beginning the sacred wedding ceremonies by seeking the divine blessings of Lord Ganesha for peace, prosperity, and obstacle-free festivities.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sun',
       enabled: true,
     },
@@ -81,7 +81,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'Holy Vedic ritual invoking Mother Earth and auspicious planetary blessings to sanctify the wedding mandap.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sparkles',
       enabled: true,
     },
@@ -97,7 +97,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'A cherished Gujarati tradition where the bride is showered with love, traditional wedding finery, and treasured blessings by her maternal family.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'heart',
       enabled: true,
     },
@@ -113,7 +113,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'A joyous musical evening filled with traditional Gujarati Raas-Garba, rhythmic Dandiya beats, and celebration under the stars.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'music',
       enabled: true,
     },
@@ -130,7 +130,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'An auspicious morning bathed in fragrant turmeric, floral laughter, holy verses, and loving blessings.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sun',
       enabled: true,
     },
@@ -147,7 +147,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'With sacred Vedic chants, holy fire, and the divine joining of hands in Hast Melap, Priyanka & Paras embark on their journey of forever.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'ring',
       enabled: true,
     },
@@ -163,7 +163,7 @@ export const brideWeddingConfig: WeddingConfig = {
       description:
         'An evening of sumptuous traditional Gujarati royal culinary delicacies in celebration of the newlyweds.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sparkles',
       enabled: true,
     },
@@ -175,7 +175,7 @@ export const brideWeddingConfig: WeddingConfig = {
       'With the divine blessings of Shree Ambaji Mataji, Lord Ganesha, and our revered ancestors and beloved elders.',
     brideParents: {
       title: 'With Compliments & Blessings From',
-      names: 'Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura',
+      names: 'Mrs. Jayshreeben & Mr. Daxeshbhai Shivlal Rajpura',
       grandparents:
         'Blessed by Shree Shivlal Jeramdas Rajpura & Smt. Ramilaben Shivlal Rajpura',
     },
@@ -220,7 +220,7 @@ export const brideWeddingConfig: WeddingConfig = {
 export const groomWeddingConfig: WeddingConfig = {
   bride: {
     name: 'Priyanka Rajpura',
-    parents: 'Daughter of Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura (Bhavnagar)',
+    parents: 'Daughter of Mrs. Jayshreeben & Mr. Daxeshbhai Shivlal Rajpura (Bhavnagar)',
     bio: 'M.Sc. IT • Blessed by Shree Ambaji Mataji & Family',
     image: '/images/couple/bride.webp',
     imagePosition: 'center 30%',
@@ -263,7 +263,7 @@ export const groomWeddingConfig: WeddingConfig = {
     address: 'Ring Road, Opposite Shriji Party Plot, Bhavnagar, Gujarat, India',
     city: 'Bhavnagar, Gujarat',
     mapsUrl:
-      'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+      'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
   },
 
   events: [
@@ -295,7 +295,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'Holy Vedic ritual invoking Mother Earth, Lord Ganesha, and planetary blessings to sanctify the wedding mandap.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sun',
       enabled: true,
     },
@@ -311,7 +311,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'A magical evening filled with traditional Gujarati Raas-Garba, rhythmic Dandiya beats, and joyous celebrations under the stars.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sparkles',
       enabled: true,
     },
@@ -327,7 +327,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'An auspicious morning bathed in fragrant turmeric, floral laughter, sacred mantras, and heartfelt blessings.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'flower',
       enabled: true,
     },
@@ -343,7 +343,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'A vibrant and joyous procession of the Groom’s Baraat accompanied by celebratory dhol rhythms and music.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'sparkles',
       enabled: true,
     },
@@ -359,7 +359,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'With sacred Vedic chants, holy fire, and the divine joining of hands in Hast Melap, Parasbharthi & Priyanka embark on their journey of forever.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'ring',
       enabled: true,
     },
@@ -375,7 +375,7 @@ export const groomWeddingConfig: WeddingConfig = {
       description:
         'An evening of sumptuous traditional Gujarati royal culinary delicacies in joyous celebration of the newlyweds.',
       mapsUrl:
-        'https://maps.app.goo.gl/bFcfvg7k3LYR58vz6',
+        'https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw',
       icon: 'glass',
       enabled: true,
     },
@@ -387,7 +387,7 @@ export const groomWeddingConfig: WeddingConfig = {
       'With the divine blessings of our Ishtadev Lord Shiva, Kuldevi Shree Kamakhya Mataji, our revered ancestors, and beloved elders.',
     brideParents: {
       title: 'With Compliments & Blessings From',
-      names: 'Mrs. Jayshreeben & Mr. Daksheshbhai Shivlal Rajpura (Bhavnagar)',
+      names: 'Mrs. Jayshreeben & Mr. Daxeshbhai Shivlal Rajpura (Bhavnagar)',
       grandparents: 'Blessed by Shree Shivlal Jeramdas Rajpura & Smt. Ramilaben Shivlal',
     },
     groomParents: {

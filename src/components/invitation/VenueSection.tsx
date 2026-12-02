@@ -61,7 +61,7 @@ export const VenueSection: React.FC<VenueSectionProps> = ({ config, viewSide = '
 
                 <div className="mt-6 pt-4 border-t border-champagne/40">
                   <a
-                    href="https://maps.google.com/?q=B.M.C.+Party+Plot+Ring+Road+Opposite+Shriji+Party+Plot+Bhavnagar+Gujarat"
+                    href="https://maps.app.goo.gl/ZGqnjdVsP4zUCyFh6?g_st=aw"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-olive-deep text-bg-primary font-sans text-xs tracking-wider uppercase hover:bg-olive-darker shadow-sm transition-all duration-300"
